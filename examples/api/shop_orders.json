@@ -1,0 +1,791 @@
+{
+  "count": 32,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "order_id": 50001,
+      "placed_at": "2026-10-22T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1007",
+        "name": "Noah Roberts"
+      },
+      "items": [
+        {
+          "sku": "PRD-1012",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1012",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1006",
+          "qty": 1
+        }
+      ],
+      "total": "71.83",
+      "shipping": {
+        "method": "standard",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50002,
+      "placed_at": "2026-11-23T00:00:00Z",
+      "status": "cancelled",
+      "customer": {
+        "id": "C-1002",
+        "name": "Ava Wright"
+      },
+      "items": [
+        {
+          "sku": "PRD-1017",
+          "qty": 3
+        }
+      ],
+      "total": "200.27",
+      "shipping": {
+        "method": "collect",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50003,
+      "placed_at": "2026-11-19T00:00:00Z",
+      "status": "cancelled",
+      "customer": {
+        "id": "C-1006",
+        "name": "Poppy Williams"
+      },
+      "items": [
+        {
+          "sku": "PRD-1006",
+          "qty": 3
+        }
+      ],
+      "total": "217.75",
+      "shipping": {
+        "method": "standard",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50004,
+      "placed_at": "2026-11-04T00:00:00Z",
+      "status": "lost_in_space",
+      "customer": {
+        "id": "C-1010",
+        "name": "Jacob Davies"
+      },
+      "items": [
+        {
+          "sku": "PRD-1020",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1015",
+          "qty": 1
+        }
+      ],
+      "total": "289.85",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50005,
+      "placed_at": "2026-11-03T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1006",
+        "name": "Jacob Clarke"
+      },
+      "items": [
+        {
+          "sku": "PRD-1015",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1013",
+          "qty": 3
+        }
+      ],
+      "total": "245.98",
+      "shipping": {
+        "method": "collect",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50006,
+      "placed_at": "2026-10-19T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1025",
+        "name": "Sophie Jones"
+      },
+      "items": [
+        {
+          "sku": "PRD-1016",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1018",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1017",
+          "qty": 1
+        }
+      ],
+      "total": "52.29",
+      "shipping": {
+        "method": "express",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50007,
+      "placed_at": "2026-11-26T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1001",
+        "name": "Arthur Roberts"
+      },
+      "items": [
+        {
+          "sku": "PRD-1008",
+          "qty": 2
+        }
+      ],
+      "total": "127.39",
+      "shipping": {
+        "method": "express",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50008,
+      "placed_at": "2026-10-21T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1023",
+        "name": "Jacob Davies"
+      },
+      "items": [
+        {
+          "sku": "PRD-1003",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1008",
+          "qty": 1
+        }
+      ],
+      "total": "free",
+      "shipping": {
+        "method": "standard",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50009,
+      "placed_at": "2026-11-09T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1003",
+        "name": "Isla Wright"
+      },
+      "items": [
+        {
+          "sku": "PRD-1005",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1016",
+          "qty": 2
+        }
+      ],
+      "total": "10.61",
+      "shipping": {
+        "method": "standard",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50010,
+      "placed_at": "2026-10-16T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1021",
+        "name": "Ethan Brown"
+      },
+      "items": [
+        {
+          "sku": "PRD-1008",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1004",
+          "qty": 1
+        }
+      ],
+      "total": "239.20",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50011,
+      "placed_at": "2026-10-10T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1014",
+        "name": "Leo Green"
+      },
+      "items": [
+        {
+          "sku": "PRD-1018",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1017",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1008",
+          "qty": 3
+        }
+      ],
+      "total": "5.46",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50012,
+      "placed_at": "2026-11-02T00:00:00Z",
+      "status": "cancelled",
+      "customer": {
+        "id": "C-1018",
+        "name": "Zara Wilson"
+      },
+      "items": [
+        {
+          "sku": "PRD-1003",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1012",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1017",
+          "qty": 3
+        }
+      ],
+      "total": "-12.50",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50013,
+      "placed_at": "2026-10-16T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1025",
+        "name": "Poppy Evans"
+      },
+      "items": [
+        {
+          "sku": "PRD-1001",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1003",
+          "qty": 2
+        }
+      ],
+      "total": "176.66",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50014,
+      "placed_at": "2026-10-31T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1005",
+        "name": "Isla Evans"
+      },
+      "items": [
+        {
+          "sku": "PRD-1011",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1006",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1015",
+          "qty": 3
+        }
+      ],
+      "total": "23.61",
+      "shipping": {
+        "method": "express",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50015,
+      "placed_at": "2026-10-21T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1017",
+        "name": "Ruby Johnson"
+      },
+      "items": [
+        {
+          "sku": "PRD-1007",
+          "qty": 1
+        }
+      ],
+      "total": "122.48",
+      "shipping": {
+        "method": "collect",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50016,
+      "placed_at": "2026-10-08T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": null,
+        "name": "Sophie Jones"
+      },
+      "items": [
+        {
+          "sku": "PRD-1007",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1012",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1011",
+          "qty": 2
+        }
+      ],
+      "total": "267.40",
+      "shipping": {
+        "method": "collect",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50017,
+      "placed_at": "2026-11-01T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1017",
+        "name": "Poppy Walker"
+      },
+      "items": [
+        {
+          "sku": "PRD-1016",
+          "qty": 3
+        }
+      ],
+      "total": "83.68",
+      "shipping": {
+        "method": "standard",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50018,
+      "placed_at": "2026-10-21T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1003",
+        "name": "Ethan Taylor"
+      },
+      "items": [
+        {
+          "sku": "PRD-1020",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1018",
+          "qty": 2
+        }
+      ],
+      "total": "101.74",
+      "shipping": {
+        "method": "express",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50019,
+      "placed_at": "2026-11-16T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1020",
+        "name": "Maya Hughes"
+      },
+      "items": [
+        {
+          "sku": "PRD-1014",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1015",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1015",
+          "qty": 1
+        }
+      ],
+      "total": "299.45",
+      "shipping": {
+        "method": "express",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50020,
+      "placed_at": "sometime last week",
+      "status": "cancelled",
+      "customer": {
+        "id": "C-1022",
+        "name": "George Taylor"
+      },
+      "items": [
+        {
+          "sku": "PRD-1013",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1017",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1006",
+          "qty": 1
+        }
+      ],
+      "total": "235.49",
+      "shipping": {
+        "method": "standard",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50021,
+      "placed_at": "2026-10-10T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1012",
+        "name": "Ava Davies"
+      },
+      "items": [
+        {
+          "sku": "PRD-1012",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1013",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1002",
+          "qty": 3
+        }
+      ],
+      "total": "114.74",
+      "shipping": {
+        "method": "standard",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50022,
+      "placed_at": "2026-10-08T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1024",
+        "name": "Freya Hall"
+      },
+      "items": [
+        {
+          "sku": "PRD-1013",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1009",
+          "qty": 1
+        }
+      ],
+      "total": "59.88",
+      "shipping": {
+        "method": "collect",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50023,
+      "placed_at": "2026-11-14T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1007",
+        "name": "Leo Patel"
+      },
+      "items": [
+        {
+          "sku": "PRD-1015",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1020",
+          "qty": 2
+        }
+      ],
+      "total": "41.18",
+      "shipping": {
+        "method": "standard",
+        "cost": 3.95
+      }
+    },
+    {
+      "order_id": 50024,
+      "placed_at": "2026-10-23T00:00:00Z",
+      "status": "paid",
+      "customer": {
+        "id": "C-1018",
+        "name": "Oscar Khan"
+      },
+      "items": [
+        {
+          "sku": "PRD-1011",
+          "qty": 3
+        }
+      ],
+      "total": "164.94",
+      "shipping": {
+        "method": "teleport",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50025,
+      "placed_at": "2026-10-02T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1018",
+        "name": "Oscar Evans"
+      },
+      "items": [
+        {
+          "sku": "PRD-1008",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1007",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1008",
+          "qty": 2
+        }
+      ],
+      "total": "173.82",
+      "shipping": {
+        "method": "express",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50026,
+      "placed_at": "2026-10-26T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1017",
+        "name": "Freya Hughes"
+      },
+      "items": [
+        {
+          "sku": "PRD-1003",
+          "qty": 2
+        }
+      ],
+      "total": "126.18",
+      "shipping": {
+        "method": "express",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50027,
+      "placed_at": "2026-11-03T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1005",
+        "name": "Ava Williams"
+      },
+      "items": [
+        {
+          "sku": "PRD-1003",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1015",
+          "qty": 3
+        }
+      ],
+      "total": "264.00",
+      "shipping": {
+        "method": "collect",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50028,
+      "placed_at": "2026-10-10T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1006",
+        "name": "Oscar Williams"
+      },
+      "items": [
+        {
+          "sku": "PRD-1017",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1004",
+          "qty": 3
+        }
+      ],
+      "total": "52.78",
+      "shipping": {
+        "method": "collect",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50029,
+      "placed_at": "2026-11-05T00:00:00Z",
+      "status": "shipped",
+      "customer": {
+        "id": "C-1005",
+        "name": "Evie Hall"
+      },
+      "items": [
+        {
+          "sku": "PRD-1003",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1007",
+          "qty": 3
+        }
+      ],
+      "total": "189.38",
+      "shipping": {
+        "method": "collect",
+        "cost": 6.95
+      }
+    },
+    {
+      "order_id": 50030,
+      "placed_at": "2026-11-09T00:00:00Z",
+      "status": "cancelled",
+      "customer": {
+        "id": "C-1011",
+        "name": "Noah Hall"
+      },
+      "items": [
+        {
+          "sku": "PRD-1006",
+          "qty": 3
+        },
+        {
+          "sku": "PRD-1019",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1006",
+          "qty": 3
+        }
+      ],
+      "total": "253.55",
+      "shipping": {
+        "method": "collect",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50001,
+      "placed_at": "2026-10-22T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1007",
+        "name": "Noah Roberts"
+      },
+      "items": [
+        {
+          "sku": "PRD-1012",
+          "qty": 1
+        },
+        {
+          "sku": "PRD-1012",
+          "qty": 2
+        },
+        {
+          "sku": "PRD-1006",
+          "qty": 1
+        }
+      ],
+      "total": "71.83",
+      "shipping": {
+        "method": "standard",
+        "cost": 0
+      }
+    },
+    {
+      "order_id": 50003,
+      "placed_at": "2026-11-19T00:00:00Z",
+      "status": "delivered",
+      "customer": {
+        "id": "C-1006",
+        "name": "Poppy Williams"
+      },
+      "items": [
+        {
+          "sku": "PRD-1006",
+          "qty": 3
+        }
+      ],
+      "total": "217.75",
+      "shipping": {
+        "method": "standard",
+        "cost": 3.95
+      }
+    }
+  ]
+}

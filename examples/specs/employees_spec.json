@@ -1,0 +1,15 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.4,
+  "columns": {
+    "employee_id": {"type": "str", "required": true, "unique": true, "pattern": "E\\d{3}"},
+    "full_name":   {"type": "str", "required": true},
+    "department":  {"type": "str", "required": true,
+                    "allowed": ["Engineering", "Sales", "Marketing", "Finance", "HR", "Operations"]},
+    "job_title":   {"type": "str"},
+    "salary":      {"type": "float", "required": true, "min": 15000, "max": 250000},
+    "start_date":  {"type": "date", "required": true, "min": "2000-01-01", "max": "today"},
+    "email":       {"type": "str", "required": true, "pattern": "email"},
+    "manager":     {"type": "bool"}
+  }
+}

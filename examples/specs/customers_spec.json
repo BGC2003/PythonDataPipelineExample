@@ -1,0 +1,18 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.4,
+  "columns": {
+    "customer_id":      {"type": "str", "required": true, "unique": true, "pattern": "C-\\d{4}"},
+    "first_name":       {"type": "str", "required": true},
+    "last_name":        {"type": "str", "required": true},
+    "email":            {"type": "str", "required": true, "pattern": "email"},
+    "phone":            {"type": "str", "pattern": "\\+44 7\\d{3} \\d{6}"},
+    "address_line1":    {"type": "str"},
+    "address_city":     {"type": "str", "required": true},
+    "address_postcode": {"type": "str", "required": true},
+    "address_country":  {"type": "str", "required": true, "allowed": ["GB", "IE"]},
+    "signup_date":      {"type": "date", "required": true, "max": "today"},
+    "marketing_opt_in": {"type": "bool", "required": true},
+    "lifetime_value":   {"type": "float", "min": 0}
+  }
+}

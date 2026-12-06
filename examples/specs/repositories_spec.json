@@ -1,0 +1,21 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.4,
+  "columns": {
+    "id":           {"type": "int", "required": true, "unique": true},
+    "name":         {"type": "str", "required": true},
+    "full_name":    {"type": "str", "required": true, "pattern": "[\\w.-]+/[\\w.-]+"},
+    "owner_login":  {"type": "str", "required": true},
+    "owner_type":   {"type": "str", "required": true, "allowed": ["User", "Organization"]},
+    "private":      {"type": "bool"},
+    "stars":        {"type": "int", "required": true, "min": 0},
+    "forks":        {"type": "int", "required": true, "min": 0},
+    "language":     {"type": "str"},
+    "created_at":   {"type": "date", "required": true, "max": "today"},
+    "updated_at":   {"type": "date", "max": "today"},
+    "license_key":  {"type": "str", "optional": true},
+    "license_name": {"type": "str", "optional": true},
+    "topics":       {"type": "str"},
+    "homepage":     {"type": "str", "pattern": "url"}
+  }
+}

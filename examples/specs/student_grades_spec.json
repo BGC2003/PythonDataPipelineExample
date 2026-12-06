@@ -1,0 +1,14 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.3,
+  "columns": {
+    "student_id": {"type": "int", "required": true, "min": 20000, "max": 29999},
+    "name":       {"type": "str", "required": true},
+    "course":     {"type": "str", "required": true,
+                   "allowed": ["Maths", "Physics", "Chemistry", "Biology", "History", "English"]},
+    "grade":      {"type": "int", "required": true, "min": 0, "max": 100},
+    "enrolled":   {"type": "date", "required": true, "max": "today"},
+    "passed":     {"type": "bool", "required": true},
+    "email":      {"type": "str", "required": true, "pattern": "email"}
+  }
+}

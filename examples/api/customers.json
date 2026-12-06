@@ -1,0 +1,418 @@
+[
+  {
+    "customer_id": "C-1001",
+    "first_name": "Arthur",
+    "last_name": "Roberts",
+    "email": "arthur.roberts1@example.com",
+    "phone": "+44 7770 203831",
+    "address": {
+      "line1": "126 Church St",
+      "city": "Glasgow",
+      "postcode": "LS12 4EN",
+      "country": "GB"
+    },
+    "signup_date": "2026-10-18T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 248.39
+  },
+  {
+    "customer_id": "C-1002",
+    "first_name": "Jacob",
+    "last_name": "Wood",
+    "email": "not-an-email",
+    "phone": "+44 7760 476096",
+    "address": {
+      "line1": "16 Church St",
+      "city": "Glasgow",
+      "postcode": "M4 8AQ",
+      "country": "GB"
+    },
+    "signup_date": "2025-08-07T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 126.45
+  },
+  {
+    "customer_id": "C-1003",
+    "first_name": "Alfie",
+    "last_name": "Davies",
+    "email": "alfie.davies3@example.com",
+    "phone": "+44 7228 925206",
+    "address": {
+      "line1": "145 Mill Lane",
+      "city": "Manchester",
+      "postcode": "CF7 4BL",
+      "country": "GB"
+    },
+    "signup_date": "2026-06-04T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 693.19
+  },
+  {
+    "customer_id": "C-1004",
+    "first_name": "Arthur",
+    "last_name": "Williams",
+    "email": "arthur.williams4@example.com",
+    "phone": "+44 7653 362829",
+    "address": {
+      "line1": "45 High St",
+      "city": "London",
+      "postcode": "M1 6BP",
+      "country": "GB"
+    },
+    "signup_date": "2022-02-02T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 663.42
+  },
+  {
+    "customer_id": "C-1005",
+    "first_name": "Freya",
+    "last_name": "Roberts",
+    "email": "freya.roberts5@example.com",
+    "phone": "+44 7638 219169",
+    "address": {
+      "line1": "191 High St",
+      "city": "Edinburgh",
+      "postcode": null,
+      "country": "IE"
+    },
+    "signup_date": "2024-10-28T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 2363.54
+  },
+  {
+    "customer_id": "C-1006",
+    "first_name": "Isla",
+    "last_name": "Hall",
+    "email": "isla.hall6@example.com",
+    "phone": "+44 7408 580292",
+    "address": {
+      "line1": "165 High St",
+      "city": "London",
+      "postcode": "G13 7GH",
+      "country": "IE"
+    },
+    "signup_date": "2025-12-29T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 183.73
+  },
+  {
+    "customer_id": "C-1007",
+    "first_name": "Noah",
+    "last_name": "Walker",
+    "email": "noah.walker7@example.com",
+    "phone": "+44 7722 255539",
+    "address": {
+      "line1": "17 Mill Lane",
+      "city": "Glasgow",
+      "postcode": "CF19 9GL",
+      "country": "IE"
+    },
+    "signup_date": "2025-05-08T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 1134.29
+  },
+  {
+    "customer_id": "C-1008",
+    "first_name": "Ethan",
+    "last_name": "Brown",
+    "email": "ethan.brown8@example.com",
+    "phone": "+44 7912 835869",
+    "address": {
+      "line1": "30 Mill Lane",
+      "city": "Belfast",
+      "postcode": "G8 7DN",
+      "country": "Atlantis"
+    },
+    "signup_date": "2024-05-01T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 781.37
+  },
+  {
+    "customer_id": "C-1009",
+    "first_name": "Chloe",
+    "last_name": "Patel",
+    "email": "chloe.patel9@example.com",
+    "phone": "+44 7483 260053",
+    "address": {
+      "line1": "176 Church St",
+      "city": "Manchester",
+      "postcode": "LS3 2EH",
+      "country": "GB"
+    },
+    "signup_date": "2026-07-21T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 1390.93
+  },
+  {
+    "customer_id": "C-1010",
+    "first_name": "Alfie",
+    "last_name": "Brown",
+    "email": "alfie.brown10@example.com",
+    "phone": "+44 7520 470774",
+    "address": {
+      "line1": "171 Church St",
+      "city": "London",
+      "postcode": "BS20 5DH",
+      "country": "GB"
+    },
+    "signup_date": "2022-11-13T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 560.61
+  },
+  {
+    "customer_id": "C-1011",
+    "first_name": "Mia",
+    "last_name": "Evans",
+    "email": "mia.evans11@example.com",
+    "phone": "+44 7965 683286",
+    "address": {
+      "line1": "95 High St",
+      "city": "Glasgow",
+      "postcode": "CF8 7FP",
+      "country": "GB"
+    },
+    "signup_date": "2025-06-01T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": -50.0
+  },
+  {
+    "customer_id": "C-1012",
+    "first_name": "Theo",
+    "last_name": "Wright",
+    "email": "theo.wright12@example.com",
+    "phone": "+44 7447 468074",
+    "address": {
+      "line1": "2 Mill Lane",
+      "city": "Leeds",
+      "postcode": "CF13 2BQ",
+      "country": "GB"
+    },
+    "signup_date": "2022-07-07T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 940.49
+  },
+  {
+    "customer_id": "C-1013",
+    "first_name": "Henry",
+    "last_name": "Walker",
+    "email": "henry.walker13@example.com",
+    "phone": "+44 7261 488028",
+    "address": {
+      "line1": "80 Park Rd",
+      "city": "Manchester",
+      "postcode": "LS5 3FH",
+      "country": "GB"
+    },
+    "signup_date": "2023-07-12T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 1654.85
+  },
+  {
+    "customer_id": "C-1014",
+    "first_name": "Rohan",
+    "last_name": "Hughes",
+    "email": "rohan.hughes14@example.com",
+    "phone": "+44 7552 534303",
+    "address": {
+      "line1": "70 Mill Lane",
+      "city": "Manchester",
+      "postcode": "BS14 2DQ",
+      "country": "IE"
+    },
+    "signup_date": "2028-05-05T10:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 113.54
+  },
+  {
+    "customer_id": "C-1015",
+    "first_name": "Max",
+    "last_name": "Hughes",
+    "email": "max.hughes15@example.com",
+    "phone": "+44 7156 108060",
+    "address": {
+      "line1": "53 Park Rd",
+      "city": "Bristol",
+      "postcode": "M9 5DH",
+      "country": "GB"
+    },
+    "signup_date": "2024-10-15T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 439.24
+  },
+  {
+    "customer_id": "C-1016",
+    "first_name": "Poppy",
+    "last_name": "Wood",
+    "email": "poppy.wood16@example.com",
+    "phone": "+44 7820 341288",
+    "address": {
+      "line1": "129 Park Rd",
+      "city": "Manchester",
+      "postcode": "G2 7AN",
+      "country": "GB"
+    },
+    "signup_date": "2026-11-01T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 1439.4
+  },
+  {
+    "customer_id": "C-1017",
+    "first_name": "Max",
+    "last_name": "Roberts",
+    "email": "max.roberts17@example.com",
+    "phone": "+44 7396 220768",
+    "address": {
+      "line1": "104 High St",
+      "city": "Cardiff",
+      "postcode": "M20 8GL",
+      "country": "GB"
+    },
+    "signup_date": "2024-06-13T00:00:00Z",
+    "marketing_opt_in": "sometimes",
+    "lifetime_value": 608.29
+  },
+  {
+    "customer_id": "C-1018",
+    "first_name": "Max",
+    "last_name": "Hall",
+    "email": "max.hall18@example.com",
+    "phone": "+44 7180 514991",
+    "address": {
+      "line1": "80 Park Rd",
+      "city": "Bristol",
+      "postcode": "BS6 2FQ",
+      "country": "GB"
+    },
+    "signup_date": "2024-12-22T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 2264.81
+  },
+  {
+    "customer_id": "C-1019",
+    "first_name": "Evie",
+    "last_name": "Evans",
+    "email": "evie.evans19@example.com",
+    "phone": "+44 7844 958729",
+    "address": {
+      "line1": "166 Mill Lane",
+      "city": "Bristol",
+      "postcode": "LS5 5BJ",
+      "country": "GB"
+    },
+    "signup_date": "2026-04-06T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 442.87
+  },
+  {
+    "customer_id": "C-1020",
+    "first_name": "Rohan",
+    "last_name": "Khan",
+    "email": "rohan.khan20@example.com",
+    "phone": "+44 7872 691119",
+    "address": {
+      "line1": "195 Church St",
+      "city": "Cardiff",
+      "postcode": "BS5 8AN",
+      "country": "IE"
+    },
+    "signup_date": "2025-07-17T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 1990.82
+  },
+  {
+    "customer_id": "C-1021",
+    "first_name": "George",
+    "last_name": "Evans",
+    "email": "george.evans21@example.com",
+    "phone": "+44 7619 177794",
+    "address": {
+      "line1": "80 Church St",
+      "city": "Edinburgh",
+      "postcode": "LS2 6DH",
+      "country": "GB"
+    },
+    "signup_date": "2025-06-13T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 1156.78
+  },
+  {
+    "customer_id": "C-1022",
+    "first_name": "Isla",
+    "last_name": "Khan",
+    "email": "isla.khan22@example.com",
+    "phone": "+44 7929 699425",
+    "address": {
+      "line1": "167 Mill Lane",
+      "city": "Cardiff",
+      "postcode": "CF16 9BH",
+      "country": "IE"
+    },
+    "signup_date": "2022-07-31T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 2455.96
+  },
+  {
+    "customer_id": "C-1023",
+    "first_name": "Noah",
+    "last_name": "Hall",
+    "email": "noah.hall23@example.com",
+    "phone": "+44 7761 280941",
+    "address": {
+      "line1": "11 Mill Lane",
+      "city": "Edinburgh",
+      "postcode": "G17 9FJ",
+      "country": "GB"
+    },
+    "signup_date": "2024-02-03T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 968.54
+  },
+  {
+    "customer_id": "C-1024",
+    "first_name": "Alfie",
+    "last_name": "Hughes",
+    "email": "alfie.hughes24@example.com",
+    "phone": "+44 7153 927564",
+    "address": {
+      "line1": "162 Park Rd",
+      "city": "Manchester",
+      "postcode": "BS4 9GN",
+      "country": "GB"
+    },
+    "signup_date": "2023-06-01T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 833.41
+  },
+  {
+    "customer_id": "C-1025",
+    "first_name": "Arthur",
+    "last_name": "Evans",
+    "email": "arthur.evans25@example.com",
+    "phone": "+44 7417 787923",
+    "address": {
+      "line1": "179 Church St",
+      "city": "Leeds",
+      "postcode": "CF3 5FN",
+      "country": "GB"
+    },
+    "signup_date": "2026-07-24T00:00:00Z",
+    "marketing_opt_in": true,
+    "lifetime_value": 1675.29
+  },
+  {
+    "customer_id": "C-1001",
+    "first_name": "Dupe",
+    "last_name": "Roberts",
+    "email": "arthur.roberts1@example.com",
+    "phone": "+44 7770 203831",
+    "address": {
+      "line1": "126 Church St",
+      "city": "Glasgow",
+      "postcode": "LS12 4EN",
+      "country": "GB"
+    },
+    "signup_date": "2026-10-18T00:00:00Z",
+    "marketing_opt_in": false,
+    "lifetime_value": 248.39
+  }
+]

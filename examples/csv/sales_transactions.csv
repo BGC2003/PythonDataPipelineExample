@@ -1,0 +1,43 @@
+txn_id;store;sku;product;qty;unit_price;sold_at;payment
+T-10001;Bristol;18374;Biscuits;2;3.99;2026-09-25 17:09;voucher
+T-10002;Bristol;72133;Tea bags;1;12.00;2026-10-02 09:17;card
+T-10003;Manchester;21799;Biscuits;0;4.75;2026-09-12 20:51;cash
+T-10004;Manchester;49673;Tea bags;4;3.99;2026-10-22 09:00;voucher
+T-10005;Glasgow;86753;Teapot;4;2.50;2026-10-07 15:13;cash
+T-10006;London;75915;Teapot;5;1.20;2026-10-08 11:42;contactless
+T-10007;Glasgow;62494;Mug;two;2.50;2026-09-08 08:51;card
+T-10008;Manchester;08982;Mug;1;12.00;2026-11-05 09:22;cash
+T-10009;Glasgow;32272;Mug;5;1.20;2026-10-22 10:02;card
+T-10010;Glasgow;74086;Mug;3;3.99;2026-10-24 19:13;cash
+T-10011;Leeds;31286;Oat milk;4;;2026-11-25 20:13;contactless
+T-10012;London;01221;Biscuits;5;6.50;2026-10-29 13:23;card
+T-10013;Manchester;66308;Oat milk;2;3.99;2026-09-10 17:10;card
+T-10014;Leeds;20677;Biscuits;5;12.00;2026-10-02 14:18;bitcoin
+T-10015;Glasgow;01026;Teapot;5;3.99;2026-11-18 19:09;card
+T-10016;London;14030;Teapot;5;2.50;2026-09-18 12:30;contactless
+T-10017;Manchester;94059;Oat milk;2;12.00;2026-10-07 18:19;contactless
+T-10018;Leeds;06659;Tea bags;6;4.75;2026-11-04 16:20;contactless
+T-10019;Leeds;17147;Teapot;3;2.50;2027-01-15 09:30;voucher
+T-10020;Bristol;73520;Tea bags;1;1.20;2026-11-10 20:02;cash
+T-10021;Leeds;76351;Mug;2;4.75;2026-11-09 08:36;cash
+T-10022;Leeds;ABC12;Oat milk;2;12.00;2026-09-06 13:15;cash
+T-10023;Leeds;73386;Honey;4;6.50;2026-11-25 09:45;cash
+T-10024;Manchester;54041;Tea bags;2;12.00;2026-10-01 10:46;contactless
+T-10025;Manchester;34971;Coffee beans;6;1.20;2026-10-23 19:25;voucher
+T-10026;Narnia;26159;Honey;4;3.99;2026-09-05 16:01;contactless
+T-10027;London;86512;Coffee beans;4;3.99;2026-09-30 11:48;contactless
+T-10028;Leeds;84081;Mug;4;12.00;2026-09-09 12:45;contactless
+T-10029;Leeds;23406;Mug;3;1.20;2026-09-04 09:58;card
+T-10030;Leeds;95492;Honey;3;4.75;2026-11-16 15:24;CARD
+T-10031;Manchester;33387;Tea bags;6;4.75;2026-10-20 17:50;card
+T-10032;Manchester;47740;Biscuits;1;12.00;2026-11-06 17:11;contactless
+T-10033;London;94340;Oat milk;5;3.99;2026-11-19 13:21;voucher
+T-10034;Leeds;72668;Coffee beans;2;4.75;2026-10-12 14:52;voucher
+T-10035;Manchester;80677;Mug;3;4.75;2026-11-26 20:46;card
+T-10036;Manchester;56347;Honey;5;6.50;2026-10-09 12:53;contactless
+T-10037;Bristol;88556;Coffee beans;5;4.75;2026-10-30 15:32;cash
+T-10038;Leeds;67562;Teapot;6;6.50;2026-11-24 09:26;contactless
+T-10039;Manchester;88185;Oat milk;2;24.99;2026-09-12 20:49;cash
+T-10040;London;32093;Biscuits;5;24.99;2026-09-19 08:25;card
+T-10005;Glasgow;86753;Teapot;4;2.50;2026-10-07 15:13;cash
+T-10012;Leeds;00042;Mug;1;6.50;2026-10-02 11:15;cash

@@ -1,0 +1,21 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.2,
+  "columns": {
+    "id":           {"type": "int", "required": true, "unique": true},
+    "name":         {"type": "str", "required": true},
+    "email":        {"type": "str", "required": true, "pattern": "email"},
+    "address_city": {"type": "str", "required": true},
+    "company_name": {"type": "str", "optional": true},
+    "username":     {"type": "str", "optional": true},
+    "phone":        {"type": "str", "optional": true},
+    "website":      {"type": "str", "optional": true},
+    "address_street":  {"type": "str", "optional": true},
+    "address_suite":   {"type": "str", "optional": true},
+    "address_zipcode": {"type": "str", "optional": true},
+    "address_geo_lat": {"type": "float", "optional": true},
+    "address_geo_lng": {"type": "float", "optional": true},
+    "company_catchphrase": {"type": "str", "optional": true},
+    "company_bs":          {"type": "str", "optional": true}
+  }
+}

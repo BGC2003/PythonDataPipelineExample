@@ -1,0 +1,19 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.4,
+  "columns": {
+    "id":                  {"type": "int", "required": true, "unique": true},
+    "sku":                 {"type": "str", "required": true, "pattern": "PRD-\\d{4}"},
+    "name":                {"type": "str", "required": true},
+    "price_amount":        {"type": "float", "required": true, "min": 0},
+    "price_currency":      {"type": "str", "required": true, "allowed": ["GBP", "EUR", "USD"]},
+    "stock":               {"type": "int", "required": true, "min": 0},
+    "rating":              {"type": "float", "min": 0, "max": 5},
+    "tags":                {"type": "str"},
+    "dimensions_width_cm":  {"type": "float", "min": 0},
+    "dimensions_height_cm": {"type": "float", "min": 0},
+    "dimensions_depth_cm":  {"type": "float", "min": 0},
+    "active":              {"type": "bool"},
+    "updated_at":          {"type": "date", "max": "today"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.25,
+  "columns": {
+    "station_id":    {"type": "str", "required": true, "allowed": ["WS-01", "WS-02", "WS-03", "WS-04", "WS-05"]},
+    "reading_time":  {"type": "date", "required": true, "max": "today"},
+    "temperature_c": {"type": "float", "required": true, "min": -50, "max": 60},
+    "humidity_pct":  {"type": "float", "min": 0, "max": 100},
+    "wind_kph":      {"type": "float", "min": 0, "max": 300},
+    "battery_ok":    {"type": "bool"}
+  }
+}

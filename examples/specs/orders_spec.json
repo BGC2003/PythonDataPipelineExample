@@ -1,0 +1,11 @@
+{
+  "strict": false,
+  "max_reject_rate": 0.5,
+  "columns": {
+    "order_id":   {"type": "int", "required": true, "unique": true},
+    "user_id":    {"type": "int", "required": true},
+    "amount":     {"type": "float", "required": true, "min": 0, "max": 10000},
+    "order_date": {"type": "date", "required": true, "max": "today"},
+    "status":     {"type": "str", "allowed": ["pending", "shipped", "completed", "refunded", "cancelled"]}
+  }
+}

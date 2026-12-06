@@ -1,0 +1,136 @@
+name: Data pipeline
+
+on:
+  # Every day at 06:00 UTC. Scheduled runs use the default branch.
+  schedule:
+    - cron: "0 6 * * *"
+  # Adds a "Run workflow" button on the Actions tab, where you can pick any source.
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "File path in the repo, or an http(s) URL (blank = run the examples)"
+        required: false
+        default: ""
+      spec:
+        description: "Spec file path (optional)"
+        required: false
+        default: ""
+      strict_schema:
+        description: "Fail on unexpected columns"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest -v
+
+  # Scheduled / manual runs with no source given. Each matrix entry is one group of sources;
+  # add your own sources as new entries or steps.
+  run-examples:
+    name: "Run: ${{ matrix.name }}"
+    needs: test
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.source == '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [example-files, local-api, live-api]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # Exit codes: 3 source missing, 4 schema drift, 5 quality gate. Any of them fails the job.
+      - name: Run every file in examples/csv and examples/api with its spec
+        if: matrix.name == 'example-files'
+        run: |
+          failed=0
+          for f in examples/csv/* examples/api/*; do
+            name=$(basename "${f%.*}")
+            python -m pipeline "$f" --spec "examples/specs/${name}_spec.json" --out "output/$name" || failed=1
+          done
+          exit $failed
+
+      - name: Serve examples/api locally and run each endpoint
+        if: matrix.name == 'local-api'
+        env:
+          API_KEY: demo-key   # for a real API, use a secret: ${{ secrets.API_TOKEN }}
+        run: |
+          python examples/serve_api.py --port 8000 --api-key "$API_KEY" &
+          sleep 2
+          failed=0
+          for name in products customers shop_orders app_events repositories; do
+            python -m pipeline "http://localhost:8000/$name" --spec "examples/specs/${name}_spec.json" \
+              --header 'Authorization: Bearer $API_KEY' --out "output/local-$name" || failed=1
+          done
+          exit $failed
+
+      - name: Run a live public API
+        if: matrix.name == 'live-api'
+        run: |
+          python -m pipeline https://jsonplaceholder.typicode.com/users \
+            --spec examples/specs/users_spec.json --strict-schema --out output/live-users
+      - name: Upload results
+        if: always()   # keep the rejected rows and report even when the run fails
+        uses: actions/upload-artifact@v5
+        with:
+          name: ${{ matrix.name }}-${{ github.run_number }}
+          path: output/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  # Manual run with a source typed into the "Run workflow" form.
+  run-custom:
+    name: "Run: custom source"
+    needs: test
+    if: github.event_name == 'workflow_dispatch' && inputs.source != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run pipeline
+        env:
+          SOURCE: ${{ inputs.source }}
+          SPEC: ${{ inputs.spec }}
+          STRICT: ${{ inputs.strict_schema }}
+        run: |
+          args=("$SOURCE" --out output/custom)
+          if [ -n "$SPEC" ]; then args+=(--spec "$SPEC"); fi
+          if [ "$STRICT" = "true" ]; then args+=(--strict-schema); fi
+          python -m pipeline "${args[@]}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: custom-${{ github.run_number }}
+          path: output/
+          if-no-files-found: ignore
+          retention-days: 14

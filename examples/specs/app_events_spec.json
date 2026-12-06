@@ -1,0 +1,15 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.25,
+  "columns": {
+    "event_id":    {"type": "str", "required": true, "unique": true, "pattern": "evt_\\d{5}"},
+    "timestamp":   {"type": "date", "required": true},
+    "level":       {"type": "str", "required": true, "allowed": ["DEBUG", "INFO", "WARN", "ERROR"]},
+    "service":     {"type": "str", "required": true,
+                    "allowed": ["auth", "checkout", "search", "payments", "notifications"]},
+    "latency_ms":  {"type": "int", "required": true, "min": 0, "max": 60000},
+    "user_id":     {"type": "str", "pattern": "u_\\d+"},
+    "http_method": {"type": "str", "required": true, "allowed": ["GET", "POST", "PUT", "PATCH", "DELETE"]},
+    "http_status": {"type": "int", "required": true, "min": 100, "max": 599}
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "sku": "PRD-1001",
+      "name": "Desk lamp",
+      "price": {
+        "amount": 30.33,
+        "currency": "USD"
+      },
+      "stock": 11,
+      "rating": 3.3,
+      "tags": [
+        "eco",
+        "new"
+      ],
+      "dimensions": {
+        "width_cm": 29,
+        "height_cm": 47,
+        "depth_cm": 11
+      },
+      "active": false,
+      "updated_at": "2026-08-05T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "sku": "PRD-1002",
+      "name": "Notebook A5",
+      "price": {
+        "amount": 17.77,
+        "currency": "EUR"
+      },
+      "stock": 222,
+      "rating": 2.8,
+      "tags": [
+        "eco",
+        "home"
+      ],
+      "dimensions": {
+        "width_cm": 38,
+        "height_cm": 34,
+        "depth_cm": 2
+      },
+      "active": true,
+      "updated_at": "2026-09-22T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "sku": "PRD-1003",
+      "name": "Fountain pen",
+      "price": {
+        "amount": "N/A",
+        "currency": "GBP"
+      },
+      "stock": 19,
+      "rating": 3.7,
+      "tags": [
+        "gift",
+        "new"
+      ],
+      "dimensions": {
+        "width_cm": 44,
+        "height_cm": 49,
+        "depth_cm": 27
+      },
+      "active": true,
+      "updated_at": "2026-11-18T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "sku": "PRD-1004",
+      "name": "Backpack",
+      "price": {
+        "amount": 41.44,
+        "currency": "USD"
+      },
+      "stock": 244,
+      "rating": 3.3,
+      "tags": [
+        "new",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 39,
+        "depth_cm": 4
+      },
+      "active": true,
+      "updated_at": "2026-08-31T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "sku": "PRD-1005",
+      "name": "Water bottle",
+      "price": {
+        "amount": 76.85,
+        "currency": "EUR"
+      },
+      "stock": 58,
+      "rating": 4.4,
+      "tags": [
+        "eco",
+        "home"
+      ],
+      "dimensions": {
+        "width_cm": 53,
+        "height_cm": 45,
+        "depth_cm": 8
+      },
+      "active": false,
+      "updated_at": "2026-08-22T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "sku": "PRD-1006",
+      "name": "Headphones",
+      "price": {
+        "amount": 84.2,
+        "currency": "GBP"
+      },
+      "stock": 11,
+      "rating": 7.2,
+      "tags": [
+        "home",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 27,
+        "height_cm": 28,
+        "depth_cm": 29
+      },
+      "active": true,
+      "updated_at": "2026-09-01T00:00:00Z"
+    },
+    {
+      "id": 7,
+      "sku": "PRD-1007",
+      "name": "Phone stand",
+      "price": {
+        "amount": 65.15,
+        "currency": "GBP"
+      },
+      "stock": 43,
+      "rating": 2.9,
+      "tags": [
+        "sale",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 44,
+        "height_cm": 48,
+        "depth_cm": 17
+      },
+      "active": false,
+      "updated_at": "2026-11-25T00:00:00Z"
+    },
+    {
+      "id": 8,
+      "sku": "PRD-1008",
+      "name": "Desk mat",
+      "price": {
+        "amount": 71.23,
+        "currency": "GBP"
+      },
+      "stock": 118,
+      "rating": 4.1,
+      "tags": [
+        "eco",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 47,
+        "height_cm": 5,
+        "depth_cm": 31
+      },
+      "active": true,
+      "updated_at": "2026-10-26T00:00:00Z"
+    },
+    {
+      "id": 9,
+      "sku": "PRD-1009",
+      "name": "USB-C cable",
+      "price": {
+        "amount": 66.95,
+        "currency": "GBP"
+      },
+      "stock": -1,
+      "rating": 4.9,
+      "tags": [
+        "sale",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 45,
+        "height_cm": 32,
+        "depth_cm": 18
+      },
+      "active": false,
+      "updated_at": "2026-11-17T00:00:00Z"
+    },
+    {
+      "id": 10,
+      "sku": "PRD-1010",
+      "name": "Plant pot",
+      "price": {
+        "amount": 38.35,
+        "currency": "USD"
+      },
+      "stock": 218,
+      "rating": 3.7,
+      "tags": [
+        "office",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 41,
+        "height_cm": 27,
+        "depth_cm": 38
+      },
+      "active": true,
+      "updated_at": "2026-10-29T00:00:00Z"
+    },
+    {
+      "id": 11,
+      "sku": "PRD-1011",
+      "name": "Candle",
+      "price": {
+        "amount": 37.54,
+        "currency": "USD"
+      },
+      "stock": 70,
+      "rating": 2.5,
+      "tags": [
+        "new",
+        "home"
+      ],
+      "dimensions": {
+        "width_cm": 43,
+        "height_cm": 52,
+        "depth_cm": 33
+      },
+      "active": true,
+      "updated_at": "2026-11-08T00:00:00Z"
+    },
+    {
+      "id": 12,
+      "sku": "PRD-1012",
+      "name": "Mouse",
+      "price": {
+        "amount": 96.47,
+        "currency": "XYZ"
+      },
+      "stock": 56,
+      "rating": 4.1,
+      "tags": [
+        "sale",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 48,
+        "height_cm": 53,
+        "depth_cm": 10
+      },
+      "active": true,
+      "updated_at": "2026-11-24T00:00:00Z"
+    },
+    {
+      "id": 13,
+      "sku": "PRD-1013",
+      "name": "Keyboard",
+      "price": {
+        "amount": 76.41,
+        "currency": "GBP"
+      },
+      "stock": 79,
+      "rating": 4.5,
+      "tags": [
+        "home",
+        "sale"
+      ],
+      "dimensions": {
+        "width_cm": 28,
+        "height_cm": 51,
+        "depth_cm": 10
+      },
+      "active": true,
+      "updated_at": "2026-11-25T00:00:00Z"
+    },
+    {
+      "id": 14,
+      "sku": "PRD-1014",
+      "name": "Monitor arm",
+      "price": {
+        "amount": 37.53,
+        "currency": "USD"
+      },
+      "stock": 44,
+      "rating": 3.0,
+      "tags": [
+        "sale",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 38,
+        "height_cm": 37,
+        "depth_cm": 19
+      },
+      "active": true,
+      "updated_at": "2026-09-02T00:00:00Z"
+    },
+    {
+      "id": 15,
+      "sku": "PRD-1015",
+      "name": "Webcam",
+      "price": {
+        "amount": 109.94,
+        "currency": "USD"
+      },
+      "stock": 247,
+      "rating": 4.5,
+      "tags": [
+        "new",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 56,
+        "height_cm": 12,
+        "depth_cm": 31
+      },
+      "active": true,
+      "updated_at": "2030-01-01T00:00:00Z"
+    },
+    {
+      "id": 16,
+      "sku": "PRD-1016",
+      "name": "Cushion",
+      "price": {
+        "amount": 91.24,
+        "currency": "GBP"
+      },
+      "stock": 220,
+      "rating": 4.2,
+      "tags": [
+        "new",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 59,
+        "height_cm": 56,
+        "depth_cm": 37
+      },
+      "active": true,
+      "updated_at": "2026-08-12T00:00:00Z"
+    },
+    {
+      "id": 17,
+      "sku": "PRD-1017",
+      "name": "Throw blanket",
+      "price": {
+        "amount": 95.51,
+        "currency": "GBP"
+      },
+      "stock": 67,
+      "rating": 3.8,
+      "tags": [
+        "eco",
+        "gift"
+      ],
+      "dimensions": {
+        "width_cm": 48,
+        "height_cm": 52,
+        "depth_cm": 18
+      },
+      "active": false,
+      "updated_at": "2026-11-14T00:00:00Z",
+      "discount_pct": 15
+    },
+    {
+      "id": 18,
+      "sku": "PRD-1018",
+      "name": "Coaster set",
+      "price": {
+        "amount": 77.71,
+        "currency": "EUR"
+      },
+      "stock": 27,
+      "rating": 4.2,
+      "tags": [
+        "eco",
+        "home"
+      ],
+      "dimensions": {
+        "width_cm": 44,
+        "height_cm": 40,
+        "depth_cm": 22
+      },
+      "active": true,
+      "updated_at": "2026-10-22T00:00:00Z"
+    },
+    {
+      "id": 19,
+      "sku": "PRD-1019",
+      "name": "Clock",
+      "price": {
+        "amount": 10.4,
+        "currency": "USD"
+      },
+      "stock": 232,
+      "rating": 4.3,
+      "tags": [
+        "new",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 12,
+        "height_cm": 13,
+        "depth_cm": 4
+      },
+      "active": true,
+      "updated_at": "2026-09-08T00:00:00Z"
+    },
+    {
+      "id": 20,
+      "sku": "PRD-1020",
+      "name": "Mirror",
+      "price": {
+        "amount": 119.52,
+        "currency": "GBP"
+      },
+      "stock": 24,
+      "rating": 3.1,
+      "tags": [
+        "sale",
+        "office"
+      ],
+      "dimensions": {
+        "width_cm": 29,
+        "height_cm": 34,
+        "depth_cm": 25
+      },
+      "active": false,
+      "updated_at": "2026-10-15T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "sku": "PRD-1004",
+      "name": "Backpack (duplicate)",
+      "price": {
+        "amount": 41.44,
+        "currency": "USD"
+      },
+      "stock": 244,
+      "rating": 3.3,
+      "tags": [
+        "new",
+        "eco"
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 39,
+        "depth_cm": 4
+      },
+      "active": true,
+      "updated_at": "2026-08-31T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 25,
+    "total": 21
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strict": true,
+  "max_reject_rate": 0.4,
+  "columns": {
+    "order_id":        {"type": "int", "required": true, "unique": true},
+    "placed_at":       {"type": "date", "required": true, "max": "today"},
+    "status":          {"type": "str", "required": true,
+                        "allowed": ["paid", "shipped", "delivered", "cancelled", "refunded"]},
+    "customer_id":     {"type": "str", "required": true, "pattern": "C-\\d{4}"},
+    "customer_name":   {"type": "str"},
+    "items":           {"type": "str", "required": true},
+    "total":           {"type": "float", "required": true, "min": 0},
+    "shipping_method": {"type": "str", "allowed": ["standard", "express", "collect"]},
+    "shipping_cost":   {"type": "float", "min": 0}
+  }
+}

@@ -1,0 +1,24 @@
+SKU,PRODUCT NAME,CATEGORY,STOCK QTY,UNIT COST,REORDER LEVEL,LAST RESTOCKED,SUPPLIER EMAIL,DISCONTINUED
+010000,"Bolts, M6 (pack of 100)",Fixings,30,$5.39,20,2026/10/31,trade@brightco.example.com,FALSE
+100107,"Wood screws, 4x40mm",Electrical,63,$14.33,20,2026/11/27,sales@toolco.example.com,FALSE
+100114,"Hinge, brass",Safety,276,$15.07,10,2026/11/01,orders@fixit.example.com,TRUE
+100121,"Wall plugs, red",Decorating,-4,$7.89,10,2026/07/29,trade@brightco.example.com,FALSE
+010004,"Sandpaper, 120 grit",Decorating,295,$1.69,10,2026/09/29,trade@brightco.example.com,TRUE
+100135,"Paint brush, 2""",Decorating,92,$29.91,20,2026/11/10,sales@toolco.example.com,FALSE
+100142,Masking tape,Electrical,178,$12.55,20,2026/11/19,orders@fixit.example.com,FALSE
+100149,"Spirit level, 60cm",Decorating,210,,20,2026/11/17,sales@toolco.example.com,FALSE
+,,,,,,,,
+010008,"Hammer, claw",Electrical,45,$9.78,20,2026/06/30,sales@toolco.example.com,FALSE
+100163,"Tape measure, 5m",Safety,236,$12.69,10,2026/10/11,sales@toolco.example.com,TRUE
+100170,"Cable ties, 200mm",Electrical,389,$2.02,20,2026/10/19,n/a,FALSE
+100177,"Drill bits, HSS set",Electrical,357,$14.80,10,2026/11/09,trade@brightco.example.com,FALSE
+010012,"Padlock, 40mm",Tools,159,$16.75,50,2026/09/13,orders@fixit.example.com,maybe
+,,,,,,,,
+100191,"Door handle, chrome",Fixings,236,$28.44,50,2026/07/10,sales@toolco.example.com,FALSE
+100198,"Sealant, white",Safety,361,$8.57,20,2026/09/29,orders@fixit.example.com,TRUE
+100205,"Glue, wood 250ml",Garden,74,$11.82,50,2026/10/09,trade@brightco.example.com,FALSE
+010016,"Light bulb, LED E27",Fixings,141,$23.29,20,2026/08/27,trade@brightco.example.com,FALSE
+100219,"Extension lead, 4-way",Fixings,144,$21.92,50,2026/10/27,trade@brightco.example.com,TRUE
+100226,"Gloves, nitrile (L)",Tools,228,$16.39,20,2026/08/25,trade@brightco.example.com,TRUE
+100233,Safety goggles,Electrical,164,$26.15,50,2026/08/01,trade@brightco.example.com,TRUE
+100135,"Paint brush, 1""",Decorating,12,$2.10,10,2026/09/09,trade@brightco.example.com,FALSE
