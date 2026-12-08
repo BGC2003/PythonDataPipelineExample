@@ -31,6 +31,18 @@ essential_imports\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt        # or requirements-gui.txt to include the GUI
 ```
 
+### Use it from another project
+
+The package can be installed straight from GitHub. That gives you `import pipeline`,
+`python -m pipeline ...` and a `data-pipeline` command:
+
+```powershell
+pip install "data-pipeline-example @ git+https://github.com/BGC2003/PythonDataPipelineExample.git"
+```
+
+My [star-schema model](https://github.com/BGC2003/retail-star-schema-model) installs it this way to clean
+its raw extracts before modelling them.
+
 ## CLI
 
 ```powershell
